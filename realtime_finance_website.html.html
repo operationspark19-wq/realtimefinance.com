@@ -1,0 +1,1571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>Realtime Finance Consultant - Find Your Dream Property in Thane & Mumbai</title>
+    <meta name="description" content="Search properties for sale and rent in Thane, Mumbai, and beyond. Realtime Finance Consultant offers expert real estate and finance solutions. Contact us today.">
+    <meta name="keywords" content="real estate thane, property in mumbai, 1bhk, 2bhk, commercial property, realtime finance, home loans, property consultant">
+    <meta name="author" content="Realtime Finance Consultant Private Limited">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Realtime Finance Consultant - Find Your Dream Property">
+    <meta property="og:description" content="Expert real estate and finance solutions in Thane and Mumbai.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1560518883-ce09059eeffa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzOTU4Mzh8MHwxfGFsbHx8fHx8fHx8fDE3MzAyOTU4ODN8&ixlib=rb-4.0.3&q=80&w=1200">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="Realtime Finance Consultant - Find Your Dream Property">
+    <meta property="twitter:description" content="Expert real estate and finance solutions in Thane and Mumbai.">
+    <meta property="twitter:image" content="https://images.unsplash.com/photo-1560518883-ce09059eeffa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzOTU4Mzh8MHwxfGFsbHx8fHx8fHx8fDE3MzAyOTU4ODN8&ixlib=rb-4.0.3&q=80&w=1200">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Custom Tailwind Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'inter': ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'brand-green': {
+                            DEFAULT: '#059669', // Emerald-600
+                            'light': '#047857', // Emerald-700
+                            'dark': '#065f46', // Emerald-800
+                        },
+                        'brand-gray': {
+                            DEFAULT: '#4b5563', // Gray-600
+                            'light': '#f3f4f6', // Gray-100
+                            'dark': '#1f2937', // Gray-800
+                        }
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 0.5s ease-in-out',
+                        'slide-in-up': 'slideInUp 0.5s ease-out',
+                        'glow': 'glow 2s infinite alternate',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: 0 },
+                            '100%': { opacity: 1 },
+                        },
+                        slideInUp: {
+                            '0%': { transform: 'translateY(20px)', opacity: 0 },
+                            '100%': { transform: 'translateY(0)', opacity: 1 },
+                        },
+                        glow: {
+                            '0%': { boxShadow: '0 0 5px #059669, 0 0 10px #059669' },
+                            '100%': { boxShadow: '0 0 20px #059669, 0 0 30px #059669' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Custom Styles -->
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        .glassmorphism {
+            background: rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        body.dark .glassmorphism {
+             background: rgba(17, 24, 39, 0.6); /* gray-900 */
+             border-bottom: 1px solid rgba(55, 65, 81, 0.5); /* gray-700 */
+        }
+        .page-section {
+            display: none;
+            animation: fadeIn 0.5s ease-in-out;
+        }
+        .page-section.active {
+            display: block;
+        }
+        .nav-link {
+            @apply relative px-3 py-2 text-sm font-medium text-gray-700 rounded-md transition-all duration-300;
+        }
+        .nav-link:hover {
+            @apply text-brand-green bg-gray-100;
+        }
+        .nav-link.active {
+            @apply text-brand-green font-semibold;
+        }
+        .nav-link.active::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 20px;
+            height: 3px;
+            background-color: #059669;
+            border-radius: 2px;
+        }
+        .btn {
+            @apply px-5 py-2.5 rounded-lg text-sm font-semibold transition-all duration-300 ease-in-out shadow-md;
+        }
+        .btn-primary {
+            @apply bg-brand-green text-white hover:bg-brand-green-light focus:outline-none focus:ring-2 focus:ring-brand-green focus:ring-opacity-50;
+        }
+        .btn-primary-glow {
+            @apply bg-brand-green text-white hover:bg-brand-green-light focus:outline-none focus:ring-2 focus:ring-brand-green focus:ring-opacity-50 shadow-[0_0_15px_rgba(5,150,105,0.5)];
+        }
+        .btn-primary-glow:hover {
+             @apply shadow-[0_0_25px_rgba(5,150,105,0.8)];
+        }
+        .btn-secondary {
+            @apply bg-gray-800 text-white hover:bg-gray-700 focus:outline-none focus:ring-2 focus:ring-gray-800 focus:ring-opacity-50;
+        }
+        .form-input {
+            @apply w-full px-4 py-2.5 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-2 focus:ring-brand-green focus:border-transparent transition-all;
+        }
+        .property-card {
+            @apply bg-white rounded-xl shadow-lg overflow-hidden transition-all duration-300 hover:shadow-2xl hover:-translate-y-1;
+        }
+        /* Hide scrollbar */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50 text-brand-gray-dark font-inter">
+
+    <!-- ===== Header / Navigation ===== -->
+    <header class="sticky top-0 z-50 w-full glassmorphism">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="#home" class="nav-route">
+                        <span class="text-2xl font-extrabold bg-gradient-to-r from-brand-green to-emerald-400 bg-clip-text text-transparent">
+                            Realtime Finance
+                        </span>
+                    </a>
+                </div>
+                
+                <!-- Desktop Nav -->
+                <div class="hidden md:flex md:items-center md:space-x-2">
+                    <a href="#home" class="nav-link nav-route active">Home</a>
+                    <a href="#properties" class="nav-link nav-route">Properties</a>
+                    <a href="#about" class="nav-link nav-route">About Us</a>
+                    <a href="#contact" class="nav-link nav-route">Contact</a>
+                    <a href="#blog" class="nav-link nav-route">Blog</a>
+                </div>
+                
+                <!-- Desktop CTA -->
+                <div class="hidden md:flex items-center space-x-2">
+                    <a href="https://wa.me/918422075130" target="_blank" class="p-2 rounded-full hover:bg-gray-100 transition-colors">
+                        <i data-lucide="phone"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-primary nav-route">
+                        Get In Touch
+                    </a>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-600 hover:text-gray-900 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-brand-green">
+                        <span class="sr-only">Open main menu</span>
+                        <i id="menu-icon-open" data-lucide="menu" class="block h-6 w-6"></i>
+                        <i id="menu-icon-close" data-lucide="x" class="hidden h-6 w-6"></i>
+                    </button>
+                </div>
+            </div>
+        </nav>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden absolute top-20 left-0 w-full bg-white shadow-lg z-40">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#home" class="nav-link nav-route mobile-nav-link block active">Home</a>
+                <a href="#properties" class="nav-link nav-route mobile-nav-link block">Properties</a>
+                <a href="#about" class="nav-link nav-route mobile-nav-link block">About Us</a>
+                <a href="#contact" class="nav-link nav-route mobile-nav-link block">Contact</a>
+                <a href="#blog" class="nav-link nav-route mobile-nav-link block">Blog</a>
+                <a href="#contact" class="mt-4 w-full text-center btn btn-primary nav-route mobile-nav-link block">
+                    Get In Touch
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== Main Content Area ===== -->
+    <main>
+        
+        <!-- ===== Homepage ===== -->
+        <section id="page-home" class="page-section">
+            <!-- Hero Section -->
+            <div class="relative h-[85vh] min-h-[600px] flex items-center justify-center text-center px-4">
+                <div class="absolute inset-0 bg-black opacity-50 z-10"></div>
+                <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzOTU4Mzh8MHwxfGFsbHx8fHx8fHx8fDE3MzAyOTU4ODN8&ixlib=rb-4.0.3&q=80&w=1920" 
+                     alt="Modern luxury home" 
+                     class="absolute inset-0 w-full h-full object-cover"
+                     onerror="this.src='https://placehold.co/1920x1080/333/999?text=Dream+Home'">
+                
+                <div class="relative z-20 space-y-6 animate-slide-in-up">
+                    <h1 class="text-4xl md:text-6xl font-extrabold text-white leading-tight shadow-text">
+                        Find Your Dream Home With
+                        <span class="block bg-gradient-to-r from-green-300 to-emerald-400 bg-clip-text text-transparent mt-2">
+                            Realtime Finance Consultant
+                        </span>
+                    </h1>
+                    <p class="text-lg md:text-xl text-gray-200 max-w-3xl mx-auto">
+                        Your trusted partner in navigating the real estate market and securing the best finance solutions.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                        <a href="#properties" class="btn btn-primary-glow btn-lg nav-route">
+                            <i data-lucide="search" class="inline-block w-5 h-5 mr-2"></i>
+                            Browse Properties
+                        </a>
+                        <a href="#contact" class="btn btn-secondary btn-lg nav-route bg-white/20 text-white backdrop-blur-sm border border-white/30 hover:bg-white/30">
+                            <i data-lucide="phone-call" class="inline-block w-5 h-5 mr-2"></i>
+                            Request Callback
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Search Bar Section -->
+            <div class="bg-gray-100 py-12">
+                <div class="max-w-6xl mx-auto px-4 -mt-32 relative z-30">
+                    <form id="home-search-form" class="grid grid-cols-1 md:grid-cols-4 gap-4 bg-white p-6 rounded-xl shadow-2xl border">
+                        <div>
+                            <label for="search-location" class="block text-sm font-medium text-gray-700">Location</label>
+                            <input type="text" id="search-location" name="location" class="form-input mt-1" placeholder="City or Locality (e.g., Thane)">
+                        </div>
+                        <div>
+                            <label for="search-type" class="block text-sm font-medium text-gray-700">Property Type</label>
+                            <select id="search-type" name="type" class="form-input mt-1">
+                                <option value="">All Types</option>
+                                <option value="1BHK">1BHK</option>
+                                <option value="2BHK">2BHK</option>
+                                <option value="3BHK">3BHK</option>
+                                <option value="Commercial">Commercial</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="search-budget" class="block text-sm font-medium text-gray-700">Budget</label>
+                            <select id="search-budget" name="budget" class="form-input mt-1">
+                                <option value="">Any Budget</option>
+                                <option value="5000000">Up to ₹50 Lacs</option>
+                                <option value="10000000">Up to ₹1 Cr</option>
+                                <option value="20000000">Up to ₹2 Cr</option>
+                                <option value="50000000">Up to ₹5 Cr</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn btn-primary md:self-end h-full text-base">
+                            <i data-lucide="search" class="inline-block w-5 h-5 mr-1"></i>
+                            Search
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Featured Projects Section -->
+            <section class="py-16 sm:py-24">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="text-center mb-12">
+                        <h2 class="text-3xl md:text-4xl font-extrabold text-brand-gray-dark">
+                            Featured Projects
+                        </h2>
+                        <p class="mt-4 text-lg text-gray-600 max-w-2xl mx-auto">
+                            Handpicked properties offering the best in location, amenities, and value.
+                        </p>
+                    </div>
+                    <div id="featured-projects-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                        <!-- Property cards will be injected here by JS -->
+                    </div>
+                    <div class="text-center mt-12">
+                        <a href="#properties" class="btn btn-primary-glow text-base nav-route">
+                            View All Properties
+                            <i data-lucide="arrow-right" class="inline-block w-5 h-5 ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Quick CTA Section -->
+            <section class="bg-gray-800 text-white py-16 sm:py-24">
+                <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-3 gap-12 text-center">
+                    <div class="space-y-3">
+                        <div class="flex items-center justify-center w-16 h-16 bg-brand-green rounded-full mx-auto shadow-lg">
+                            <i data-lucide="phone-call" class="w-8 h-8 text-white"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold">Direct Call</h3>
+                        <p class="text-gray-300">Speak directly to our property experts.</p>
+                        <a href="tel:+918422075130" class="font-medium text-brand-green hover:text-green-300 transition-colors">
+                            +91 84220 75130
+                        </a>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex items-center justify-center w-16 h-16 bg-brand-green rounded-full mx-auto shadow-lg">
+                            <i data-lucide="message-circle" class="w-8 h-8 text-white"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold">WhatsApp Chat</h3>
+                        <p class="text-gray-300">Get instant answers to your queries.</p>
+                        <a href="https://wa.me/918422075130?text=Hi, I'm interested in a property." target="_blank" class="font-medium text-brand-green hover:text-green-300 transition-colors">
+                            Chat With Us
+                        </a>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex items-center justify-center w-16 h-16 bg-brand-green rounded-full mx-auto shadow-lg">
+                            <i data-lucide="mail" class="w-8 h-8 text-white"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold">Email Us</h3>
+                        <p class="text-gray-300">Send us your detailed requirements.</p>
+                        <a href="mailto:info@realtimefinance.com" class="font-medium text-brand-green hover:text-green-300 transition-colors">
+                            info@realtimefinance.com
+                        </a>
+                    </div>
+                </div>
+            </section>
+            
+        </section>
+
+        <!-- ===== Property Listings Page ===== -->
+        <section id="page-properties" class="page-section">
+            <div class="bg-gray-100 py-8">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <h1 class="text-3xl font-extrabold text-brand-gray-dark mb-6">Our Properties</h1>
+                    
+                    <!-- Filters Bar -->
+                    <div class="sticky top-20 z-30 bg-gray-100 py-4 mb-6">
+                        <form id="listing-filters" class="grid grid-cols-2 md:grid-cols-5 gap-4 bg-white p-4 rounded-lg shadow-md">
+                            <div>
+                                <label for="filter-city" class="block text-sm font-medium text-gray-700">City</label>
+                                <select id="filter-city" name="city" class="form-input mt-1 text-sm">
+                                    <option value="">All Cities</option>
+                                    <!-- Options populated by JS -->
+                                </select>
+                            </div>
+                            <div>
+                                <label for="filter-locality" class="block text-sm font-medium text-gray-700">Locality</label>
+                                <select id="filter-locality" name="locality" class="form-input mt-1 text-sm">
+                                    <option value="">All Localities</option>
+                                    <!-- Options populated by JS -->
+                                </select>
+                            </div>
+                            <div>
+                                <label for="filter-type" class="block text-sm font-medium text-gray-700">Type</label>
+                                <select id="filter-type" name="type" class="form-input mt-1 text-sm">
+                                    <option value="">All Types</option>
+                                    <!-- Options populated by JS -->
+                                </select>
+                            </div>
+                            <div>
+                                <label for="filter-price" class="block text-sm font-medium text-gray-700">Price Range</label>
+                                <select id="filter-price" name="price" class="form-input mt-1 text-sm">
+                                    <option value="">Any Price</option>
+                                    <option value="5000000">Up to ₹50 Lacs</option>
+                                    <option value="10000000">Up to ₹1 Cr</option>
+                                    <option value="20000000">Up to ₹2 Cr</option>
+                                    <option value="50000000">Up to ₹5 Cr</option>
+                                    <option value="50000001">Above ₹5 Cr</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="filter-status" class="block text-sm font-medium text-gray-700">Status</label>
+                                <select id="filter-status" name="status" class="form-input mt-1 text-sm">
+                                    <option value="">Any Status</option>
+                                    <option value="Ready">Ready to Move</option>
+                                    <option value="Under Construction">Under Construction</option>
+                                </select>
+                            </div>
+                        </form>
+                    </div>
+
+                    <!-- Property Grid -->
+                    <div id="property-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                        <!-- Property cards will be injected here by JS -->
+                    </div>
+                    <div id="no-results-message" class="hidden text-center py-12">
+                        <h3 class="text-2xl font-semibold text-gray-700">No Properties Found</h3>
+                        <p class="text-gray-500 mt-2">Try adjusting your filters to find your perfect home.</p>
+                    </div>
+
+                    <!-- Pagination -->
+                    <div id="pagination-controls" class="flex justify-center items-center space-x-4 mt-12 py-4">
+                        <!-- Pagination buttons will be injected here by JS -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== Property Detail Page ===== -->
+        <section id="page-property-detail" class="page-section">
+            <div class="bg-white py-12">
+                <!-- Content will be injected here by JS -->
+                <div id="property-detail-content" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <!-- Placeholder for loading state -->
+                    <div class="text-center py-20">
+                        <div class="animate-spin rounded-full h-12 w-12 border-b-2 border-brand-green mx-auto"></div>
+                        <p class="mt-4 text-lg text-gray-600">Loading Property Details...</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== About Us Page ===== -->
+        <section id="page-about" class="page-section">
+            <div class="bg-white py-16 sm:py-24">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <!-- Company Mission -->
+                    <div class="text-center mb-16">
+                        <h1 class="text-4xl md:text-5xl font-extrabold bg-gradient-to-r from-brand-green to-emerald-400 bg-clip-text text-transparent">
+                            About Us
+                        </h1>
+                        <p class="mt-6 text-xl text-gray-700 max-w-3xl mx-auto font-medium">
+                            “Empowering buyers with trusted real estate and finance solutions.”
+                        </p>
+                        <p class="mt-4 text-lg text-gray-600 max-w-3xl mx-auto">
+                            Realtime Finance Consultant Pvt. Ltd. is a premier real estate advisory firm based in Thane. We specialize in providing comprehensive solutions for property buyers, sellers, and investors, seamlessly integrating finance and loan services to make your dream a reality. Our team of dedicated professionals is committed to transparency, integrity, and client satisfaction.
+                        </p>
+                    </div>
+
+                    <!-- Meet the Team -->
+                    <div class="mb-16">
+                        <h2 class="text-3xl md:text-4xl font-extrabold text-brand-gray-dark text-center mb-12">
+                            Meet Our Expert Team
+                        </h2>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                            <!-- Team Member Card -->
+                            <div class="text-center bg-gray-50 p-6 rounded-xl shadow-lg transition-all duration-300 hover:shadow-2xl hover:-translate-y-1">
+                                <img class="w-32 h-32 rounded-full mx-auto mb-4 object-cover border-4 border-brand-green/20" 
+                                     src="https://placehold.co/200x200/e2e8f0/333?text=Piyush+S" 
+                                     alt="Piyush Singh">
+                                <h3 class="text-xl font-bold text-brand-gray-dark">Piyush Singh</h3>
+                                <p class="text-brand-green font-medium">Founder & Managing Director</p>
+                            </div>
+                            
+                            <!-- Team Member Card -->
+                            <div class="text-center bg-gray-50 p-6 rounded-xl shadow-lg transition-all duration-300 hover:shadow-2xl hover:-translate-y-1">
+                                <img class="w-32 h-32 rounded-full mx-auto mb-4 object-cover border-4 border-brand-green/20" 
+                                     src="https://placehold.co/200x200/e2e8f0/333?text=Ekta+J" 
+                                     alt="Ekta Joshi">
+                                <h3 class="text-xl font-bold text-brand-gray-dark">Ekta Joshi</h3>
+                                <p class="text-brand-green font-medium">Head of Operations</p>
+                            </div>
+                            
+                            <!-- Team Member Card -->
+                            <div class="text-center bg-gray-50 p-6 rounded-xl shadow-lg transition-all duration-300 hover:shadow-2xl hover:-translate-y-1">
+                                <img class="w-32 h-32 rounded-full mx-auto mb-4 object-cover border-4 border-brand-green/20" 
+                                     src="https://placehold.co/200x200/e2e8f0/333?text=Vikas+W" 
+                                     alt="Vikas Wakade">
+                                <h3 class="text-xl font-bold text-brand-gray-dark">Vikas Wakade</h3>
+                                <p class="text-brand-green font-medium">Senior Property Consultant</p>
+                            </div>
+                            
+                            <!-- Team Member Card -->
+                            <div class="text-center bg-gray-50 p-6 rounded-xl shadow-lg transition-all duration-300 hover:shadow-2xl hover:-translate-y-1">
+                                <img class="w-32 h-32 rounded-full mx-auto mb-4 object-cover border-4 border-brand-green/20" 
+                                     src="https://placehold.co/200x200/e2e8f0/333?text=Deepika+T" 
+                                     alt="Deepika Thorat">
+                                <h3 class="text-xl font-bold text-brand-gray-dark">Deepika Thorat</h3>
+                                <p class="text-brand-green font-medium">Finance & Loan Expert</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== Contact Page ===== -->
+        <section id="page-contact" class="page-section">
+            <div class="bg-gray-50 py-16 sm:py-24">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="text-center mb-12">
+                        <h1 class="text-4xl md:text-5xl font-extrabold bg-gradient-to-r from-brand-green to-emerald-400 bg-clip-text text-transparent">
+                            Get In Touch
+                        </h1>
+                        <p class="mt-4 text-lg text-gray-600 max-w-2xl mx-auto">
+                            We're here to help. Contact us by phone, email, or drop by our office.
+                        </p>
+                    </div>
+
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
+                        <!-- Contact Form -->
+                        <div class="bg-white p-8 rounded-xl shadow-xl border">
+                            <h2 class="text-2xl font-bold text-brand-gray-dark mb-6">Send Us a Message</h2>
+                            <!-- 
+                                IMPORTANT: Replace this action URL with your own Formspree URL.
+                            -->
+                            <form action="https://formspree.io/f/YOUR_UNIQUE_ID" method="POST" class="space-y-5">
+                                <div>
+                                    <label for="contact-name" class="block text-sm font-medium text-gray-700">Full Name</label>
+                                    <input type="text" id="contact-name" name="name" class="form-input mt-1" placeholder="Your Name" required>
+                                </div>
+                                <div>
+                                    <label for="contact-email" class="block text-sm font-medium text-gray-700">Email Address</label>
+                                    <input type="email" id="contact-email" name="email" class="form-input mt-1" placeholder="you@example.com" required>
+                                </div>
+                                <div>
+                                    <label for="contact-phone" class="block text-sm font-medium text-gray-700">Phone Number</label>
+                                    <input type="tel" id="contact-phone" name="phone" class="form-input mt-1" placeholder="+91 00000 00000" required>
+                                </div>
+                                <div>
+                                    <label for="contact-message" class="block text-sm font-medium text-gray-700">Message</label>
+                                    <textarea id="contact-message" name="message" rows="4" class="form-input mt-1" placeholder="How can we help you?" required></textarea>
+                                </div>
+                                <div>
+                                    <button type="submit" class="btn btn-primary-glow w-full text-base">
+                                        Send Message
+                                    </button>
+                                </div>
+                            </form>
+                        </div>
+                        
+                        <!-- Contact Details & Map -->
+                        <div class="space-y-8">
+                            <div class="bg-white p-8 rounded-xl shadow-xl border">
+                                <h2 class="text-2xl font-bold text-brand-gray-dark mb-6">Contact Information</h2>
+                                <div class="space-y-4 text-gray-700">
+                                    <div class="flex items-start space-x-4">
+                                        <i data-lucide="map-pin" class="w-6 h-6 text-brand-green flex-shrink-0 mt-1"></i>
+                                        <div>
+                                            <h4 class="font-semibold">Office Address</h4>
+                                            <p>316, 3rd Floor Centrum, Plot No. C-3, S.G. Barve Road, Wagle Estate, Thane West – 400604</p>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-start space-x-4">
+                                        <i data-lucide="phone" class="w-6 h-6 text-brand-green flex-shrink-0 mt-1"></i>
+                                        <div>
+                                            <h4 class="font-semibold">Phone</h4>
+                                            <a href="tel:+918422075130" class="hover:text-brand-green">+91 84220 75130</a>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-start space-x-4">
+                                        <i data-lucide="mail" class="w-6 h-6 text-brand-green flex-shrink-0 mt-1"></i>
+                                        <div>
+                                            <h4 class="font-semibold">Email</h4>
+                                            <a href="mailto:info@realtimefinance.com" class="hover:text-brand-green">info@realtimefinance.com</a>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-start space-x-4">
+                                        <i data-lucide="clock" class="w-6 h-6 text-brand-green flex-shrink-0 mt-1"></i>
+                                        <div>
+                                            <h4 class="font-semibold">Business Hours</h4>
+                                            <p>Mon–Sat: 9 AM – 7 PM</p>
+                                            <p>Sun: 10 AM – 4 PM</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Google Map Embed -->
+                            <div>
+                                <iframe 
+                                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3768.196378174415!2d72.96347527589531!3d19.1865910489508!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7b8e55543c861%3A0xc304a3273e34b726!2sCentrum!5e0!3m2!1sen!2sin!4v1701172823450!5m2!1sen!2sin" 
+                                    width="100%" 
+                                    height="300" 
+                                    style="border:0;" 
+                                    allowfullscreen="" 
+                                    loading="lazy" 
+                                    referrerpolicy="no-referrer-when-downgrade"
+                                    class="rounded-xl shadow-xl">
+                                </iframe>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- ===== Blog Page ===== -->
+        <section id="page-blog" class="page-section">
+            <div class="bg-gray-50 py-16 sm:py-24">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="text-center mb-12">
+                        <h1 class="text-4xl md:text-5xl font-extrabold bg-gradient-to-r from-brand-green to-emerald-400 bg-clip-text text-transparent">
+                            Real Estate Insights
+                        </h1>
+                        <p class="mt-4 text-lg text-gray-600 max-w-2xl mx-auto">
+                            Tips, market trends, and finance advice from our experts. (Blog Coming Soon)
+                        </p>
+                    </div>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                        <!-- Blog Post Card -->
+                        <div class="bg-white rounded-xl shadow-lg overflow-hidden transition-all duration-300 hover:shadow-2xl hover:-translate-y-1">
+                            <img class="h-56 w-full object-cover" src="https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzOTU4Mzh8MHwxfGFsbHx8fHx8fHx8fDE3MzAyOTU4ODN8&ixlib=rb-4.0.3&q=80&w=600" alt="Laptop on a desk">
+                            <div class="p-6">
+                                <span class="text-sm text-brand-green font-medium">Market Trends</span>
+                                <h3 class="mt-2 text-xl font-semibold text-brand-gray-dark">Top 5 Localities to Invest in Thane 2025</h3>
+                                <p class="mt-3 text-gray-600">Discover the hotspots in Thane that promise high returns and a great lifestyle...</p>
+                                <a href="#" class="mt-4 inline-block text-brand-green font-medium hover:text-brand-green-light">Read More &rarr;</a>
+                            </div>
+                        </div>
+                        <!-- Blog Post Card -->
+                        <div class="bg-white rounded-xl shadow-lg overflow-hidden transition-all duration-300 hover:shadow-2xl hover:-translate-y-1">
+                            <img class="h-56 w-full object-cover" src="https://images.unsplash.com/photo-1579621970795-87f55d907279?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzOTU4Mzh8MHwxfGFsbHx8fHx8fHx8fDE3MzAyOTU4ODN8&ixlib=rb-4.0.3&q=80&w=600" alt="Person calculating finances">
+                            <div class="p-6">
+                                <span class="text-sm text-brand-green font-medium">Finance Tips</span>
+                                <h3 class="mt-2 text-xl font-semibold text-brand-gray-dark">A Beginner's Guide to Home Loan CIBIL Scores</h3>
+                                <p class="mt-3 text-gray-600">Understand how your CIBIL score affects your home loan eligibility and how to improve it...</p>
+                                <a href="#" class="mt-4 inline-block text-brand-green font-medium hover:text-brand-green-light">Read More &rarr;</a>
+                            </div>
+                        </div>
+                        <!-- Blog Post Card -->
+                        <div class="bg-white rounded-xl shadow-lg overflow-hidden transition-all duration-300 hover:shadow-2xl hover:-translate-y-1">
+                            <img class="h-56 w-full object-cover" src="https://images.unsplash.com/photo-1449844908441-8829872d2607?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzOTU4Mzh8MHwxfGFsbHx8fHx8fHx8fDE3MzAyOTU4ODN8&ixlib=rb-4.0.3&q=80&w=600" alt="Keys to a new home">
+                            <div class="p-6">
+                                <span class="text-sm text-brand-green font-medium">Buying Guide</span>
+                                <h3 class="mt-2 text-xl font-semibold text-brand-gray-dark">Ready vs. Under Construction: What's Right for You?</h3>
+                                <p class="mt-3 text-gray-600">A detailed comparison to help you make an informed decision on your property purchase...</p>
+                                <a href="#" class="mt-4 inline-block text-brand-green font-medium hover:text-brand-green-light">Read More &rarr;</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+    </main>
+
+    <!-- ===== Footer ===== -->
+    <footer class="bg-gray-800 text-gray-300 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <!-- Column 1: About -->
+                <div class="space-y-4">
+                    <a href="#home" class="nav-route">
+                        <span class="text-2xl font-extrabold text-white">
+                            Realtime Finance
+                        </span>
+                    </a>
+                    <p class="text-sm">
+                        Your trusted partner in real estate and finance. We help you find your dream property and the right financing solution.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="https://wa.me/918422075130" target="_blank" class="p-2 bg-gray-700 rounded-full hover:bg-brand-green transition-colors" aria-label="WhatsApp">
+                            <i data-lucide="message-circle" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" target="_blank" class="p-2 bg-gray-700 rounded-full hover:bg-brand-green transition-colors" aria-label="Facebook">
+                            <i data-lucide="facebook" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" target="_blank" class="p-2 bg-gray-700 rounded-full hover:bg-brand-green transition-colors" aria-label="Instagram">
+                            <i data-lucide="instagram" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" target="_blank" class="p-2 bg-gray-700 rounded-full hover:bg-brand-green transition-colors" aria-label="LinkedIn">
+                            <i data-lucide="linkedin" class="w-5 h-5"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Column 2: Quick Links -->
+                <div>
+                    <h4 class="text-lg font-semibold text-white mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#home" class="nav-route hover:text-white transition-colors">Home</a></li>
+                        <li><a href="#properties" class="nav-route hover:text-white transition-colors">Properties</a></li>
+                        <li><a href="#about" class="nav-route hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="#contact" class="nav-route hover:text-white transition-colors">Contact</a></li>
+                        <li><a href="#blog" class="nav-route hover:text-white transition-colors">Blog</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Column 3: Contact Details -->
+                <div>
+                    <h4 class="text-lg font-semibold text-white mb-4">Contact Info</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li class="flex items-start space-x-3">
+                            <i data-lucide="map-pin" class="w-5 h-5 flex-shrink-0 mt-0.5"></i>
+                            <span>316, 3rd Floor Centrum, Wagle Estate, Thane West – 400604</span>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <i data-lucide="phone" class="w-5 h-5"></i>
+                            <a href="tel:+918422075130" class="hover:text-white transition-colors">+91 84220 75130</a>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <i data-lucide="mail" class="w-5 h-5"></i>
+                            <a href="mailto:info@realtimefinance.com" class="hover:text-white transition-colors">info@realtimefinance.com</a>
+                        </li>
+                        <li class="flex items-start space-x-3">
+                            <i data-lucide="clock" class="w-5 h-5 flex-shrink-0 mt-0.5"></i>
+                            <span>Mon–Sat: 9AM–7PM<br>Sun: 10AM–4PM</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Column 4: Newsletter (Optional) -->
+                <div>
+                    <h4 class="text-lg font-semibold text-white mb-4">Stay Updated</h4>
+                    <p class="text-sm mb-3">Get the latest properties and market updates.</p>
+                    <form class="flex">
+                        <input type="email" placeholder="Your Email" class="w-full px-3 py-2 rounded-l-md text-sm text-gray-800 focus:outline-none">
+                        <button type="submit" class="p-2.5 bg-brand-green rounded-r-md hover:bg-brand-green-light">
+                            <i data-lucide="arrow-right" class="w-5 h-5 text-white"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 pt-6 text-center text-sm">
+                <p>&copy; <span id="current-year"></span> Realtime Finance Consultant Private Limited. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== JavaScript Logic ===== -->
+    <script type="module">
+        // ----- MOCK DATABASE -----
+        // In a real application, this data would come from a backend API
+        const mockProperties = [
+            {
+                id: 1,
+                title: "Luxurious 2BHK at Lodha Amara",
+                city: "Thane",
+                locality: "Kolshet Road",
+                price: 13000000,
+                type: "2BHK",
+                status: "Ready",
+                area: 720,
+                image: "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzOTU4Mzh8MHwxfGFsbHx8fHx8fHx8fDE3MzAyOTU4ODN8&ixlib=rb-4.0.3&q=80&w=800",
+                images: [
+                    "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzOTU4Mzh8MHwxfGFsbHx8fHx8fHx8fDE3MzAyOTU4ODN8&ixlib=rb-4.0.3&q=80&w=1200",
+                    "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzOTU4Mzh8MHwxfGFsbHx8fHx8fHx8fDE3MzAyOTU4ODN8&ixlib=rb-4.0.3&q=80&w=1200",
+                    "https://images.unsplash.com/photo-1556912173-3bb406ef7e77?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzOTU4Mzh8MHwxfGFsbHx8fHx8fHx8fDE3MzAyOTU4ODN8&ixlib=rb-4.0.3&q=80&w=1200"
+                ],
+                amenities: ["Swimming Pool", "Gymnasium", "Club House", "24/7 Security", "Parking", "Kids Play Area"],
+                description: "Experience luxury living at Lodha Amara, located on Kolshet Road, Thane. This ready-to-move 2BHK offers world-class amenities and unparalleled connectivity. A perfect home for a modern family."
+            },
+            {
+                id: 2,
+                title: "Spacious 3BHK in Hiranandani Estate",
+                city: "Thane",
+                locality: "Panch Pakhadi",
+                price: 25000000,
+                type: "3BHK",
+                status: "Ready",
+                area: 1100,
+                image: "https://images.unsplash.com/photo-1570129477492-45c003edd2be?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzOTU4Mzh8MHwxfGFsbHx8fHx8fHx8fDE3MzAyOTU4ODN8&ixlib=rb-4.0.3&q=80&w=800",
+                images: ["https://images.unsplash.com/photo-1570129477492-45c003edd2be?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzOTU4Mzh8MHwxfGFsbHx8fHx8fHx8fDE3MzAyOTU4ODN8&ixlib=rb-4.0.3&q=80&w=1200"],
+                amenities: ["Garden", "Club House", "Security", "Reserved Parking", "Power Backup"],
+                description: "A beautifully designed 3BHK apartment in the heart of Thane at Hiranandani Estate. Enjoy a premium lifestyle with all modern amenities at your doorstep."
+            },
+            {
+                id: 3,
+                title: "Affordable 1BHK at Runwal Eirene",
+                city: "Thane",
+                locality: "Balkum",
+                price: 7500000,
+                type: "1BHK",
+                status: "Under Construction",
+                area: 450,
+                image: "https://images.unsplash.com/photo-1583608205776-bfd35f0d9f83?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzOTU4Mzh8MHwxfGFsbHx8fHx8fHx8fDE3MzAyOTU4ODN8&ixlib=rb-4.0.3&q=80&w=800",
+                images: ["https://images.unsplash.com/photo-1583608205776-bfd35f0d9f83?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzOTU4Mzh8MHwxfGFsbHx8fHx8fHx8fDE3MzAyOTU4ODN8&ixlib=rb-4.0.3&q=80&w=1200"],
+                amenities: ["Gym", "Swimming Pool", "Jogging Track", "Indoor Games"],
+                description: "Your perfect starter home. This 1BHK at Runwal Eirene is under construction and offers a modern lifestyle with excellent amenities at an unbeatable price."
+            },
+            {
+                id: 4,
+                title: "Prime Commercial Office Space",
+                city: "Thane",
+                locality: "Wagle Estate",
+                price: 18000000,
+                type: "Commercial",
+                status: "Ready",
+                area: 1000,
+                image: "https://images.unsplash.com/photo-1543269865-cbf427effbad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzOTU4Mzh8MHwxfGFsbHx8fHx8fHx8fDE3MzAyOTU4ODN8&ixlib=rb-4.0.3&q=80&w=800",
+                images: ["https://images.unsplash.com/photo-1543269865-cbf427effbad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzOTU4Mzh8MHwxfGFsbHx8fHx8fHx8fDE3MzAyOTU4ODN8&ixlib=rb-4.0.3&q=80&w=1200"],
+                amenities: ["24/7 Security", "Power Backup", "Lift", "Parking", "Main Road"],
+                description: "Grow your business at this prime commercial office space in Wagle Estate, Thane. Ready to move in with all essential amenities and great connectivity."
+            },
+            {
+                id: 5,
+                title: "Sea View 2BHK in Bandra",
+                city: "Mumbai",
+                locality: "Bandra",
+                price: 45000000,
+                type: "2BHK",
+                status: "Ready",
+                area: 900,
+                image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzOTU4Mzh8MHwxfGFsbHx8fHx8fHx8fDE3MzAyOTU4ODN8&ixlib=rb-4.0.3&q=80&w=800",
+                images: ["https://images.unsplash.com/photo-1600585154340-be6161a56a0c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzOTU4Mzh8MHwxfGFsbHx8fHx8fHx8fDE3MzAyOTU4ODN8&ixlib=rb-4.0.3&q=80&w=1200"],
+                amenities: ["Sea Facing", "Security", "Gym", "Parking"],
+                description: "A rare opportunity to own a sea-view 2BHK in the queen of suburbs, Bandra. This apartment offers stunning views and a lifestyle to match."
+            },
+            {
+                id: 6,
+                title: "Modern 1BHK in Andheri East",
+                city: "Mumbai",
+                locality: "Andheri",
+                price: 9800000,
+                type: "1BHK",
+                status: "Ready",
+                area: 480,
+                image: "https://images.unsplash.com/photo-1493809842364-78817add7ffb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzOTU4Mzh8MHwxfGFsbHx8fHx8fHx8fDE3MzAyOTU4ODN8&ixlib=rb-4.0.3&q=80&w=800",
+                images: ["https://images.unsplash.com/photo-1493809842364-78817add7ffb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzOTU4Mzh8MHwxfGFsbHx8fHx8fHx8fDE3MzAyOTU4ODN8&ixlib=rb-4.0.3&q=80&w=1200"],
+                amenities: ["Gym", "Security", "Parking", "Near Metro"],
+                description: "Compact and modern 1BHK located near Andheri Metro station. Perfect for working professionals and small families."
+            },
+            {
+                id: 7,
+                title: "Luxury 4BHK Penthouse",
+                city: "Mumbai",
+                locality: "Powai",
+                price: 85000000,
+                type: "4BHK+",
+                status: "Ready",
+                area: 2200,
+                image: "https://images.unsplash.com/photo-1600585152220-90363fe7e115?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzOTU4Mzh8MHwxfGFsbHx8fHx8fHx8fDE3MzAyOTU4ODN8&ixlib=rb-4.0.3&q=80&w=800",
+                images: ["https://images.unsplash.com/photo-1600585152220-90363fe7e115?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzOTU4Mzh8MHwxfGFsbHx8fHx8fHx8fDE3MzAyOTU4ODN8&ixlib=rb-4.0.3&q=80&w=1200"],
+                amenities: ["Private Terrace", "Pool", "Gym", "Lake View"],
+                description: "An exclusive penthouse in Powai with breathtaking views of the lake. This 4BHK home is the epitome of luxury and style."
+            },
+            {
+                id: 8,
+                title: "Retail Shop in Ghodbunder Road",
+                city: "Thane",
+                locality: "Ghodbunder Road",
+                price: 12000000,
+                type: "Commercial",
+                status: "Ready",
+                area: 600,
+                image: "https://images.unsplash.com/photo-1522204523234-8729aa6e3d5f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzOTU4Mzh8MHwxfGFsbHx8fHx8fHx8fDE3MzAyOTU4ODN8&ixlib=rb-4.0.3&q=80&w=800",
+                images: ["https://images.unsplash.com/photo-1522204523234-8729aa6e3d5f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzOTU4Mzh8MHwxfGFsbHx8fHx8fHx8fDE3MzAyOTU4ODN8&ixlib=rb-4.0.3&q=80&w=1200"],
+                amenities: ["Main Road Facing", "Parking", "High Footfall"],
+                description: "A high-visibility retail shop on the bustling Ghodbunder Road. Ideal for showrooms, clinics, or cafes. "
+            },
+            {
+                id: 9,
+                title: "Compact 2BHK in Vartak Nagar",
+                city: "Thane",
+                locality: "Vartak Nagar",
+                price: 9500000,
+                type: "2BHK",
+                status: "Ready",
+                area: 610,
+                image: "https://images.unsplash.com/photo-1501183638710-841dd1904471?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzOTU4Mzh8MHwxfGFsbHx8fHx8fHx8fDE3MzAyOTU4ODN8&ixlib=rb-4.0.3&q=80&w=800",
+                images: ["https://images.unsplash.com/photo-1501183638710-841dd1904471?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzOTU4Mzh8MHwxfGFsbHx8fHx8fHx8fDE3MzAyOTU4ODN8&ixlib=rb-4.0.3&q=80&w=1200"],
+                amenities: ["Security", "Kids Play Area", "Parking"],
+                description: "A cozy and well-maintained 2BHK in Vartak Nagar, offering excellent connectivity to all parts of Thane."
+            },
+            {
+                id: 10,
+                title: "New 2BHK Project in Dombivli",
+                city: "Mumbai Metropolitan",
+                locality: "Dombivli",
+                price: 4800000,
+                type: "2BHK",
+                status: "Under Construction",
+                area: 650,
+                image: "https://images.unsplash.com/photo-1516156008657-31c82c352f9c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzOTU4Mzh8MHwxfGFsbHx8fHx8fHx8fDE3MzAyOTU4ODN8&ixlib=rb-4.0.3&q=80&w=800",
+                images: ["https://images.unsplash.com/photo-1516156008657-31c82c352f9c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzOTU4Mzh8MHwxfGFsbHx8fHx8fHx8fDE3MzAyOTU4ODN8&ixlib=rb-4.0.3&q=80&w=1200"],
+                amenities: ["Club House", "Gym", "Garden", "Near Station"],
+                description: "An affordable new project in Dombivli, offering 2BHKs with modern amenities. Great investment opportunity."
+            }
+        ];
+        
+        // ----- APPLICATION STATE -----
+        let currentFilters = {
+            location: '',
+            type: '',
+            budget: '',
+            city: '',
+            locality: '',
+            status: '',
+            price: '',
+        };
+        let currentPage = 1;
+        const propertiesPerPage = 9;
+
+        // ----- DOM Elements -----
+        const pages = document.querySelectorAll('.page-section');
+        const navLinks = document.querySelectorAll('.nav-route');
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIconOpen = document.getElementById('menu-icon-open');
+        const menuIconClose = document.getElementById('menu-icon-close');
+        
+        // ----- HELPER FUNCTIONS -----
+        
+        /**
+         * Formats a number as Indian Rupee currency.
+         * @param {number} num - The number to format.
+         * @returns {string} - The formatted currency string.
+         */
+        const formatCurrency = (num) => {
+            const val = num / 100000; // Convert to Lacs or Cr
+            if (val >= 100) {
+                return `₹ ${(val / 100).toFixed(2)} Cr`;
+            }
+            return `₹ ${val.toFixed(2)} Lacs`;
+        };
+
+        /**
+         * Creates an HTML string for a property card.
+         * @param {object} property - The property object.
+         * @returns {string} - The HTML string for the card.
+         */
+        const createPropertyCard = (property) => {
+            return `
+                <a href="#property-${property.id}" class="property-card-link nav-route" data-id="${property.id}">
+                    <div class="property-card">
+                        <div class="relative">
+                            <img class="h-56 w-full object-cover" 
+                                 src="${property.image}" 
+                                 alt="${property.title}"
+                                 onerror="this.src='https://placehold.co/600x400/e2e8f0/333?text=Property+Image'">
+                            <span class="absolute top-4 left-4 bg-brand-green text-white text-xs font-semibold px-3 py-1 rounded-full">${property.status}</span>
+                            <span class="absolute top-4 right-4 bg-black/50 text-white text-xs font-semibold px-3 py-1 rounded-full backdrop-blur-sm">${property.type}</span>
+                        </div>
+                        <div class="p-5">
+                            <h3 class="text-xl font-bold text-brand-gray-dark truncate">${property.title}</h3>
+                            <div class="flex items-center text-gray-600 mt-2">
+                                <i data-lucide="map-pin" class="w-4 h-4 mr-2 text-brand-green"></i>
+                                <span class="text-sm">${property.locality}, ${property.city}</span>
+                            </div>
+                            <div class="flex justify-between items-center mt-4">
+                                <div>
+                                    <span class="text-2xl font-extrabold text-brand-green">${formatCurrency(property.price)}</span>
+                                </div>
+                                <div class="text-right">
+                                    <span class="text-sm font-medium text-gray-700">${property.area} sq.ft.</span>
+                                </div>
+                            </div>
+                            <button class="w-full btn btn-secondary mt-4">View Details</button>
+                        </div>
+                    </div>
+                </a>
+            `;
+        };
+        
+        /**
+         * Creates an HTML string for the property detail page.
+         * @param {object} property - The property object.
+         * @returns {string} - The HTML string for the detail page.
+         */
+        const createPropertyDetailHTML = (property) => {
+            return `
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                    <!-- Left Column (Images & Details) -->
+                    <div class="lg:col-span-2 space-y-8">
+                        <!-- Image Carousel (Simplified) -->
+                        <div>
+                            <img class="w-full h-[500px] object-cover rounded-xl shadow-lg" 
+                                 src="${property.images[0]}" 
+                                 alt="${property.title}"
+                                 onerror="this.src='https://placehold.co/1200x800/e2e8f0/333?text=Property+Image'">
+                            <!-- Thumbnail gallery -->
+                            <div class="flex space-x-2 mt-4 overflow-x-auto no-scrollbar">
+                                ${property.images.map((img, index) => `
+                                    <img src="${img}" 
+                                         class="w-24 h-20 object-cover rounded-md cursor-pointer border-2 ${index === 0 ? 'border-brand-green' : 'border-transparent'}" 
+                                         alt="Thumbnail ${index + 1}"
+                                         onerror="this.src='https://placehold.co/100x100/e2e8f0/333?text=Img'">
+                                `).join('')}
+                            </div>
+                        </div>
+                        
+                        <!-- Title & Price -->
+                        <div class="bg-white p-6 rounded-xl shadow-md border">
+                            <span class="text-sm font-medium text-brand-green px-3 py-1 bg-green-50 rounded-full">${property.status}</span>
+                            <h1 class="text-4xl font-extrabold text-brand-gray-dark mt-3">${property.title}</h1>
+                            <div class="flex items-center text-gray-600 mt-3">
+                                <i data-lucide="map-pin" class="w-5 h-5 mr-2 text-brand-green"></i>
+                                <span class="text-lg">${property.locality}, ${property.city}</span>
+                            </div>
+                            <div class="mt-4">
+                                <span class="text-4xl font-extrabold text-brand-green">${formatCurrency(property.price)}</span>
+                                <span class="text-gray-600 text-sm ml-2">(All inclusive)</span>
+                            </div>
+                        </div>
+
+                        <!-- Key Highlights -->
+                        <div class="bg-white p-6 rounded-xl shadow-md border">
+                            <h2 class="text-2xl font-bold text-brand-gray-dark mb-4">Key Highlights</h2>
+                            <div class="grid grid-cols-2 md:grid-cols-3 gap-4 text-gray-700">
+                                <div class="flex items-center space-x-3">
+                                    <i data-lucide="check-circle" class="w-5 h-5 text-brand-green"></i>
+                                    <span><strong>Type:</strong> ${property.type}</span>
+                                </div>
+                                <div class="flex items-center space-x-3">
+                                    <i data-lucide="check-circle" class="w-5 h-5 text-brand-green"></i>
+                                    <span><strong>Area:</strong> ${property.area} sq.ft.</span>
+                                </div>
+                                <div class="flex items-center space-x-3">
+                                    <i data-lucide="check-circle" class="w-5 h-5 text-brand-green"></i>
+                                    <span><strong>Status:</strong> ${property.status}</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- ✨ AI Insights Section -->
+                        <div class="bg-white p-6 rounded-xl shadow-md border border-brand-green/20">
+                            <h2 class="text-2xl font-bold text-brand-gray-dark mb-4 flex items-center">
+                                <i data-lucide="sparkles" class="w-6 h-6 text-brand-green mr-2"></i>
+                                AI-Powered Insights
+                            </h2>
+                            <div class="space-y-4">
+                                <!-- AI Feature 1: Neighborhood Guide -->
+                                <div>
+                                    <button id="ai-neighborhood-btn" class="btn btn-secondary w-full flex items-center justify-center space-x-2">
+                                        <i data-lucide="sparkles" class="w-4 h-4"></i>
+                                        <span>Generate Neighborhood Guide</span>
+                                    </button>
+                                    <div id="ai-neighborhood-output" class="hidden mt-4 p-4 bg-gray-50 rounded-lg text-gray-700 leading-relaxed whitespace-pre-line">
+                                        <!-- Loading spinner -->
+                                        <div class="flex items-center justify-center">
+                                            <div class="animate-spin rounded-full h-5 w-5 border-b-2 border-brand-green"></div>
+                                            <span class="ml-3">Generating insights...</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- AI Feature 2: Financial Snapshot -->
+                                <div>
+                                    <button id="ai-finance-btn" class="btn btn-secondary w-full flex items-center justify-center space-x-2">
+                                        <i data-lucide="sparkles" class="w-4 h-4"></i>
+                                        <span>Get AI Financial Snapshot</span>
+                                    </button>
+                                    <div id="ai-finance-output" class="hidden mt-4 p-4 bg-gray-50 rounded-lg text-gray-700 leading-relaxed whitespace-pre-line">
+                                        <!-- Loading spinner -->
+                                        <div class="flex items-center justify-center">
+                                            <div class="animate-spin rounded-full h-5 w-5 border-b-2 border-brand-green"></div>
+                                            <span class="ml-3">Calculating snapshot...</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Description -->
+                        <div class="bg-white p-6 rounded-xl shadow-md border">
+                            <h2 class="text-2xl font-bold text-brand-gray-dark mb-4">About this property</h2>
+                            <p class="text-gray-600 leading-relaxed">${property.description}</p>
+                        </div>
+                        
+                        <!-- Amenities -->
+                        <div class="bg-white p-6 rounded-xl shadow-md border">
+                            <h2 class="text-2xl font-bold text-brand-gray-dark mb-6">Amenities</h2>
+                            <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
+                                ${property.amenities.map(amenity => `
+                                    <div class="flex items-center space-x-3 p-3 bg-gray-50 rounded-lg">
+                                        <i data-lucide="check" class="w-5 h-5 text-brand-green"></i>
+                                        <span class="text-sm font-medium text-gray-700">${amenity}</span>
+                                    </div>
+                                `).join('')}
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Right Column (Enquiry Form & CTAs) -->
+                    <div class="lg:col-span-1">
+                        <div class="sticky top-24 space-y-6">
+                            <!-- Enquiry Form -->
+                            <div class="bg-white p-6 rounded-xl shadow-xl border border-brand-green/30">
+                                <h2 class="text-2xl font-bold text-brand-gray-dark mb-5 text-center">Interested in this Property?</h2>
+                                <!-- 
+                                    IMPORTANT: Replace this action URL with your own Formspree URL.
+                                -->
+                                <form action="https://formspree.io/f/YOUR_UNIQUE_ID" method="POST" class="space-y-4">
+                                    <!-- Hidden fields for property info -->
+                                    <input type="hidden" name="property_id" value="${property.id}">
+                                    <input type="hidden" name="property_name" value="${property.title}">
+                                    
+                                    <div>
+                                        <label for="enquiry-name" class="sr-only">Full Name</label>
+                                        <input type="text" id="enquiry-name" name="name" class="form-input" placeholder="Your Name" required>
+                                    </div>
+                                    <div>
+                                        <label for="enquiry-email" class="sr-only">Email</label>
+                                        <input type="email" id="enquiry-email" name="email" class="form-input" placeholder="Your Email" required>
+                                    </div>
+                                    <div>
+                                        <label for="enquiry-phone" class="sr-only">Phone</label>
+                                        <input type="tel" id="enquiry-phone" name="phone" class="form-input" placeholder="Your Phone" required>
+                                    </div>
+                                    <div>
+                                        <label for="enquiry-message" class="sr-only">Message</label>
+                                        <textarea id="enquiry-message" name="message" rows="3" class="form-input" placeholder="I'm interested in this property..."></textarea>
+                                    </div>
+                                    <button type="submit" class="btn btn-primary-glow w-full text-base">
+                                        Submit Enquiry
+                                    </button>
+                                </form>
+                            </div>
+                            
+                            <!-- Quick CTAs -->
+                            <div class="bg-gray-800 p-6 rounded-xl shadow-xl text-center space-y-4">
+                                <h3 class="text-xl font-semibold text-white">Speak to an Expert</h3>
+                                <a href="tel:+918422075130" class="btn bg-white text-brand-green w-full hover:bg-gray-100">
+                                    <i data-lucide="phone" class="inline-block w-5 h-5 mr-2"></i>
+                                    Call Now
+                                </a>
+                                <a href="https://wa.me/918422075130?text=Hi, I'm interested in the property: ${encodeURIComponent(property.title)} (ID: ${property.id})" 
+                                   target="_blank" 
+                                   class="btn bg-green-500 text-white w-full hover:bg-green-600">
+                                    <i data-lucide="message-circle" class="inline-block w-5 h-5 mr-2"></i>
+                                    WhatsApp Us
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `;
+        };
+        
+        // ----- PAGE ROUTING -----
+        
+        /**
+         * Shows the specified page and hides others.
+         * @param {string} pageId - The ID of the page to show (e.g., "home", "properties").
+         */
+        const showPage = (pageId) => {
+            // Remove 'page-' prefix if it exists (from property detail)
+            let routeId = pageId.startsWith('page-') ? pageId.substring(5) : pageId;
+            
+            // Handle property detail routes
+            if (routeId.startsWith('property-')) {
+                const propertyId = routeId.split('-')[1];
+                renderPropertyDetail(propertyId);
+                // Set the detail page section to active
+                pages.forEach(p => p.classList.remove('active'));
+                document.getElementById('page-property-detail').classList.add('active');
+            } else {
+                // Handle standard pages
+                pages.forEach(page => {
+                    page.classList.toggle('active', page.id === `page-${routeId}`);
+                });
+                
+                // Special render functions for dynamic pages
+                if (routeId === 'home') {
+                    renderFeaturedProjects();
+                }
+                if (routeId === 'properties') {
+                    renderPropertyListings();
+                }
+            }
+            
+            // Update active nav links
+            updateActiveNav(routeId);
+            
+            // Scroll to top
+            window.scrollTo(0, 0);
+        };
+        
+        /**
+         * Updates the active state of navigation links.
+         * @param {string} activePageId - The ID of the currently active page.
+         */
+        const updateActiveNav = (activePageId) => {
+            // Normalize ID (e.g., "property-1" should highlight "properties")
+            let basePageId = activePageId.startsWith('property-') ? 'properties' : activePageId;
+            
+            document.querySelectorAll('.nav-link').forEach(link => {
+                const linkPageId = link.getAttribute('href').substring(1);
+                link.classList.toggle('active', linkPageId === basePageId);
+            });
+        };
+
+        /**
+         * Handles changes in the URL hash.
+         */
+        const handleHashChange = () => {
+            const pageId = window.location.hash.substring(1) || 'home';
+            showPage(pageId);
+        };
+
+        // ----- DYNAMIC CONTENT RENDERING -----
+
+        /**
+         * Renders the featured projects on the homepage.
+         */
+        const renderFeaturedProjects = () => {
+            const grid = document.getElementById('featured-projects-grid');
+            if (!grid) return;
+            // Show first 3 properties as featured
+            const featured = mockProperties.slice(0, 3);
+            grid.innerHTML = featured.map(createPropertyCard).join('');
+            lucide.createIcons(); // Re-render icons
+        };
+
+        /**
+         * Renders the property detail page.
+         * @param {string} propertyId - The ID of the property to render.
+         */
+        const renderPropertyDetail = (propertyId) => {
+            const contentEl = document.getElementById('property-detail-content');
+            const property = mockProperties.find(p => p.id == propertyId);
+            
+            if (property) {
+                contentEl.innerHTML = createPropertyDetailHTML(property);
+
+                // --- ADDED FOR GEMINI ---
+                const neighborhoodBtn = document.getElementById('ai-neighborhood-btn');
+                const neighborhoodOutput = document.getElementById('ai-neighborhood-output');
+                const financeBtn = document.getElementById('ai-finance-btn');
+                const financeOutput = document.getElementById('ai-finance-output');
+
+                if (neighborhoodBtn) {
+                    neighborhoodBtn.addEventListener('click', async () => {
+                        neighborhoodOutput.innerHTML = `<div class="flex items-center justify-center"><div class="animate-spin rounded-full h-5 w-5 border-b-2 border-brand-green"></div><span class="ml-3">Generating insights...</span></div>`;
+                        neighborhoodOutput.classList.remove('hidden');
+                        neighborhoodBtn.disabled = true;
+                        
+                        const systemPrompt = "Act as a local real estate expert for an Indian audience. Be enthusiastic and helpful.";
+                        const userQuery = `Write a short guide (about 100-150 words) for someone considering moving to ${property.locality}, ${property.city}. Highlight key landmarks, lifestyle (e.g., family-friendly, bustling, quiet), and nearby facilities like schools, hospitals, or restaurants. Format as a single, engaging paragraph.`;
+                        
+                        const resultText = await callGeminiAPI(userQuery, systemPrompt);
+                        neighborhoodOutput.innerHTML = resultText || "Sorry, I couldn't generate insights at this time.";
+                        neighborhoodBtn.disabled = false;
+                    });
+                }
+                
+                if (financeBtn) {
+                    financeBtn.addEventListener('click', async () => {
+                        financeOutput.innerHTML = `<div class="flex items-center justify-center"><div class="animate-spin rounded-full h-5 w-5 border-b-2 border-brand-green"></div><span class="ml-3">Calculating snapshot...</span></div>`;
+                        financeOutput.classList.remove('hidden');
+                        financeBtn.disabled = true;
+                        
+                        const systemPrompt = "Act as a friendly Indian home loan advisor. Be concise, clear, and encouraging. Use simple bullet points with markdown. Do not use bold formatting.";
+                        const userQuery = `A user is looking at a property worth ${formatCurrency(property.price)}. Provide a quick financial snapshot:
+1.  Calculate a sample 20% down payment.
+2.  Calculate a sample monthly EMI (assume 8.5% interest for 20 years on the remaining 80% loan amount).
+3.  Give 2-3 essential tips for getting a home loan in India.
+Format the output clearly using bullet points.`;
+                        
+                        const resultText = await callGeminiAPI(userQuery, systemPrompt);
+                        financeOutput.innerHTML = resultText || "Sorry, I couldn't generate insights at this time.";
+                        financeBtn.disabled = false;
+                    });
+                }
+                // --- END GEMINI ADD ---
+
+            } else {
+                contentEl.innerHTML = `
+                    <div class="text-center py-20">
+                        <h2 class="text-3xl font-bold text-brand-gray-dark">Property Not Found</h2>
+                        <p class="text-lg text-gray-600 mt-4">We couldn't find the property you were looking for.</p>
+                        <a href="#properties" class="btn btn-primary mt-8 nav-route">Back to Listings</a>
+                    </div>
+                `;
+            }
+            lucide.createIcons(); // Re-render icons
+        };
+        
+        /**
+         * Filters properties based on current filter state.
+         * @returns {Array} - The array of filtered properties.
+         */
+        const filterProperties = () => {
+            return mockProperties.filter(p => {
+                const locationMatch = !currentFilters.location || 
+                                      p.city.toLowerCase().includes(currentFilters.location) || 
+                                      p.locality.toLowerCase().includes(currentFilters.location);
+                
+                const typeMatch = !currentFilters.type || p.type === currentFilters.type;
+                const statusMatch = !currentFilters.status || p.status === currentFilters.status;
+                const cityMatch = !currentFilters.city || p.city === currentFilters.city;
+                const localityMatch = !currentFilters.locality || p.locality === currentFilters.locality;
+                
+                const budgetMatch = !currentFilters.budget || p.price <= parseInt(currentFilters.budget, 10);
+                
+                let priceMatch = true;
+                if (currentFilters.price) {
+                    const priceVal = parseInt(currentFilters.price, 10);
+                    if (priceVal === 50000001) { // "Above 5 Cr"
+                        priceMatch = p.price > 50000000;
+                    } else {
+                        priceMatch = p.price <= priceVal;
+                    }
+                }
+                
+                return locationMatch && typeMatch && statusMatch && cityMatch && localityMatch && budgetMatch && priceMatch;
+            });
+        };
+        
+        /**
+         * Renders the property listings based on filters and pagination.
+         */
+        const renderPropertyListings = () => {
+            const grid = document.getElementById('property-grid');
+            const noResults = document.getElementById('no-results-message');
+            const paginationControls = document.getElementById('pagination-controls');
+            
+            if (!grid || !noResults || !paginationControls) return;
+            
+            const filteredProperties = filterProperties();
+            
+            if (filteredProperties.length === 0) {
+                grid.innerHTML = '';
+                noResults.classList.remove('hidden');
+                paginationControls.innerHTML = '';
+                return;
+            }
+            
+            noResults.classList.add('hidden');
+            
+            // Pagination logic
+            const totalPages = Math.ceil(filteredProperties.length / propertiesPerPage);
+            currentPage = Math.min(Math.max(1, currentPage), totalPages); // Ensure currentPage is valid
+            
+            const start = (currentPage - 1) * propertiesPerPage;
+            const end = start + propertiesPerPage;
+            const propertiesToRender = filteredProperties.slice(start, end);
+            
+            grid.innerHTML = propertiesToRender.map(createPropertyCard).join('');
+            
+            // Render pagination controls
+            paginationControls.innerHTML = '';
+            if (totalPages > 1) {
+                // Previous Button
+                const prevButton = document.createElement('button');
+                prevButton.innerHTML = `<i data-lucide="arrow-left" class="w-5 h-5 mr-2"></i> Previous`;
+                prevButton.className = "btn btn-secondary flex items-center";
+                if (currentPage === 1) {
+                    prevButton.disabled = true;
+                    prevButton.classList.add('opacity-50', 'cursor-not-allowed');
+                }
+                prevButton.addEventListener('click', () => {
+                    currentPage--;
+                    renderPropertyListings();
+                    window.scrollTo(0, 300);
+                });
+                paginationControls.appendChild(prevButton);
+                
+                // Page Info
+                const pageInfo = document.createElement('span');
+                pageInfo.className = "text-gray-700 font-medium";
+                pageInfo.textContent = `Page ${currentPage} of ${totalPages}`;
+                paginationControls.appendChild(pageInfo);
+
+                // Next Button
+                const nextButton = document.createElement('button');
+                nextButton.innerHTML = `Next <i data-lucide="arrow-right" class="w-5 h-5 ml-2"></i>`;
+                nextButton.className = "btn btn-primary flex items-center";
+                if (currentPage === totalPages) {
+                    nextButton.disabled = true;
+                    nextButton.classList.add('opacity-50', 'cursor-not-allowed');
+                }
+                nextButton.addEventListener('click', () => {
+                    currentPage++;
+                    renderPropertyListings();
+                    window.scrollTo(0, 300);
+                });
+                paginationControls.appendChild(nextButton);
+            }
+            
+            lucide.createIcons(); // Re-render icons
+        };
+
+        /**
+         * Populates filter dropdowns with unique values from the mock database.
+         */
+        const populateFilters = () => {
+            const cities = [...new Set(mockProperties.map(p => p.city))];
+            const localities = [...new Set(mockProperties.map(p => p.locality))];
+            const types = [...new Set(mockProperties.map(p => p.type))];
+            
+            const citySelect = document.getElementById('filter-city');
+            const localitySelect = document.getElementById('filter-locality');
+            const typeSelects = [document.getElementById('search-type'), document.getElementById('filter-type')];
+            
+            const populateSelect = (select, options) => {
+                if (!select) return;
+                options.sort().forEach(option => {
+                    select.innerHTML += `<option value="${option}">${option}</option>`;
+                });
+            };
+            
+            populateSelect(citySelect, cities);
+            populateSelect(localitySelect, localities);
+            typeSelects.forEach(select => populateSelect(select, types));
+        };
+        
+        // ----- EVENT LISTENERS -----
+        
+        /**
+         * Adds click listeners to all navigation links.
+         */
+        const addNavListeners = () => {
+            navLinks.forEach(link => {
+                link.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    const pageId = link.getAttribute('href').substring(1);
+                    window.location.hash = pageId;
+                    
+                    // Close mobile menu on click
+                    if (mobileMenu.classList.contains('hidden') === false) {
+                        mobileMenu.classList.add('hidden');
+                        menuIconOpen.classList.remove('hidden');
+                        menuIconClose.classList.add('hidden');
+                    }
+                });
+            });
+        };
+        
+        /**
+         * Adds listeners to filter and search forms.
+         */
+        const addFormListeners = () => {
+            const homeSearchForm = document.getElementById('home-search-form');
+            const listingFilters = document.getElementById('listing-filters');
+            
+            homeSearchForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                currentFilters.location = document.getElementById('search-location').value.toLowerCase();
+                currentFilters.type = document.getElementById('search-type').value;
+                currentFilters.budget = document.getElementById('search-budget').value;
+                
+                // Reset page-specific filters
+                currentFilters.city = '';
+                currentFilters.locality = '';
+                currentFilters.status = '';
+                currentFilters.price = '';
+                
+                // Sync filter values to listing page
+                document.getElementById('filter-type').value = currentFilters.type;
+                document.getElementById('filter-price').value = currentFilters.budget;
+                
+                currentPage = 1;
+                window.location.hash = 'properties';
+            });
+            
+            listingFilters.addEventListener('change', () => {
+                currentFilters.city = document.getElementById('filter-city').value;
+                currentFilters.locality = document.getElementById('filter-locality').value;
+                currentFilters.type = document.getElementById('filter-type').value;
+                currentFilters.price = document.getElementById('filter-price').value;
+                currentFilters.status = document.getElementById('filter-status').value;
+                
+                // Reset home search filters
+                currentFilters.location = '';
+                currentFilters.budget = '';
+
+                currentPage = 1;
+                renderPropertyListings();
+            });
+        };
+
+        // Mobile menu toggle
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            menuIconOpen.classList.toggle('hidden');
+            menuIconClose.classList.toggle('hidden');
+        });
+        
+        // ----- INITIALIZATION -----
+        document.addEventListener('DOMContentLoaded', () => {
+            // Set current year in footer
+            document.getElementById('current-year').textContent = new Date().getFullYear();
+            
+            // Add all event listeners
+            addNavListeners();
+            addFormListeners();
+            
+            // Handle hash changes for routing
+            window.addEventListener('hashchange', handleHashChange);
+            
+            // Populate dynamic content
+            populateFilters();
+            
+            // Initial page load
+            handleHashChange(); // Load page based on current hash or default to 'home'
+            
+            // Render Lucide icons
+            lucide.createIcons();
+        });
+
+
+        // ----- GEMINI API FUNCTIONS -----
+
+        /**
+         * Fetches data from Gemini API with exponential backoff.
+         * @param {string} apiUrl - The API endpoint.
+         * @param {object} payload - The request payload.
+         * @param {number} retries - Number of retries left.
+         * @param {number} delay - Current delay in ms.
+         * @returns {Promise<object|null>} - The JSON response or null.
+         */
+        async function fetchWithRetry(apiUrl, payload, retries = 3, delay = 1000) {
+            try {
+                const response = await fetch(apiUrl, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                });
+
+                if (!response.ok) {
+                    // Don't log 4xx/5xx errors as "retries" to console, just retry
+                    throw new Error(`HTTP error! status: ${response.status}`);
+                }
+                return await response.json();
+
+            } catch (error) {
+                // error.message is not logged to console
+                if (retries > 0) {
+                    await new Promise(res => setTimeout(res, delay));
+                    return fetchWithRetry(apiUrl, payload, retries - 1, delay * 2);
+                } else {
+                    // Final attempt failed
+                    console.error("Gemini API call failed after multiple retries.");
+                    return null;
+                }
+            }
+        }
+
+        /**
+         * Calls the Gemini API to generate content.
+         * @param {string} userQuery - The user's prompt.
+         * @param {string} [systemPrompt] - Optional system instruction.
+         * @returns {Promise<string|null>} - The generated text or null.
+         */
+        async function callGeminiAPI(userQuery, systemPrompt = "") {
+            const apiKey = ""; // API key is handled by the environment
+            const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-09-2025:generateContent?key=${apiKey}`;
+
+            const payload = {
+                contents: [{ parts: [{ text: userQuery }] }]
+            };
+
+            if (systemPrompt) {
+                payload.systemInstruction = {
+                    parts: [{ text: systemPrompt }]
+                };
+            }
+
+            try {
+                const result = await fetchWithRetry(apiUrl, payload);
+                
+                if (result && result.candidates && result.candidates[0].content?.parts?.[0]?.text) {
+                    let text = result.candidates[0].content.parts[0].text;
+                    // Basic cleanup for markdown
+                    text = text.replace(/[*#]/g, ''); // Remove common markdown formatting
+                    return text;
+                } else {
+                    console.error("Invalid Gemini API response structure:", result);
+                    return "Sorry, I received an unexpected response. Please try again.";
+                }
+            } catch (error) {
+                console.error("Error calling Gemini API:", error);
+                return "Sorry, there was an error connecting to the AI service.";
+            }
+        }
+
+    </script>
+</body>
+</html>
+
